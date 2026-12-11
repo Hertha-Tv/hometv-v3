@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">German4K Ultra</string>
+    <string name="nav_home">Start</string>
+    <string name="nav_live_tv">Live-TV</string>
+    <string name="nav_movies">Filme</string>
+    <string name="nav_series">Serien</string>
+    <string name="nav_search">Suche</string>
+    <string name="nav_sport">Hertha</string>
+    <string name="nav_recordings">Aufnahmen</string>
+    <string name="nav_settings">Einstellungen</string>
+</resources>
