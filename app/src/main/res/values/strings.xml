@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">German4K Ultra</string>
+    <string name="app_name">HomeTV v3</string>
     <string name="nav_home">Start</string>
     <string name="nav_live_tv">Live-TV</string>
     <string name="nav_movies">Filme</string>

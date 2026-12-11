@@ -16,7 +16,7 @@ import tv.own.owntv.core.content.YouTubeHistoryItem
 /** When true, TV focus animations are disabled app-wide (calmer on weak sticks). */
 val LocalReduceAnimations = staticCompositionLocalOf { false }
 
-private const val DEFAULT_UPDATE_REPO = "Hertha-Tv/german4k-ultra"
+private const val DEFAULT_UPDATE_REPO = "Hertha-Tv/hometv-v3"
 
 private val Context.dataStore by preferencesDataStore(name = "german4k_prefs")
 

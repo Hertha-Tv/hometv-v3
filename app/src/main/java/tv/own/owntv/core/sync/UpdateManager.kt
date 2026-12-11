@@ -59,7 +59,7 @@ class UpdateManager(private val context: Context) {
         if (customManifestUrl.isNotBlank()) {
             fetchFromManifest(customManifestUrl.trim())
         } else {
-            fetchFromGitHubReleases(githubRepo.trim().ifBlank { "Hertha-Tv/german4k-ultra" })
+            fetchFromGitHubReleases(githubRepo.trim().ifBlank { "Hertha-Tv/hometv-v3" })
         }
     }
 

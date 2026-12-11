@@ -13,8 +13,8 @@ android {
     applicationId = "tv.own.owntv"
     minSdk = 24
     targetSdk = 36
-    versionCode = 1000
-    versionName = "1.0.0"
+    versionCode = 300000
+    versionName = "3.0.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }

@@ -252,7 +252,7 @@ fun SettingsUpdatesScreen(
     ) {
         SectionTitleRow(
             title = "Einstellungen, IPTV & Update-Kanal",
-            subtitle = "German4K ${tv.own.owntv.BuildConfig.VERSION_NAME} (Code ${tv.own.owntv.BuildConfig.VERSION_CODE}) · ABI: ${android.os.Build.SUPPORTED_ABIS.firstOrNull() ?: "ARM"}",
+            subtitle = "HomeTV ${tv.own.owntv.BuildConfig.VERSION_NAME} (Code ${tv.own.owntv.BuildConfig.VERSION_CODE}) · ABI: ${android.os.Build.SUPPORTED_ABIS.firstOrNull() ?: "ARM"}",
             actionLabel = "Konfigurationsmenü öffnen",
             onActionClick = onOpenSetupWizard
         )
@@ -277,7 +277,7 @@ fun SettingsUpdatesScreen(
                     item {
                         SettingsCard(title = "App-Updates") {
                             Text(
-                                text = "Installierte Version: German4K ${tv.own.owntv.BuildConfig.VERSION_NAME} (Build ${tv.own.owntv.BuildConfig.VERSION_CODE})",
+                                text = "Installierte Version: HomeTV ${tv.own.owntv.BuildConfig.VERSION_NAME} (Build ${tv.own.owntv.BuildConfig.VERSION_CODE})",
                                 color = OwnTextMuted,
                                 style = MaterialTheme.typography.bodyMedium
                             )
@@ -739,7 +739,7 @@ fun SettingsUpdatesScreen(
                             ) {
                                 Column(modifier = Modifier.weight(1f)) {
                                     Text("Beim Fire-TV-Start automatisch öffnen", color = OwnWhite)
-                                    Text("Startet German4K nach dem Booten automatisch als TV-Zentrale (inkl. HOME-Launcher-Kategorie).", color = OwnTextMuted, style = MaterialTheme.typography.bodyMedium)
+                                    Text("Startet HomeTV nach dem Booten automatisch als TV-Zentrale (inkl. HOME-Launcher-Kategorie).", color = OwnTextMuted, style = MaterialTheme.typography.bodyMedium)
                                 }
                                 Switch(checked = autoStartOnBoot, onCheckedChange = {
                                     autoStartOnBoot = it

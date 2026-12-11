@@ -125,7 +125,7 @@ fun PlayerScreen(
         } else null
     }
     val activeUrl = offlinePath?.let { "file://$it" } ?: currentChannel?.streamUrl ?: directUrl
-    val activeTitle = currentChannel?.name ?: directTitle.ifBlank { "German4K Player" }
+    val activeTitle = currentChannel?.name ?: directTitle.ifBlank { "HomeTV Player" }
     val isLiveChannel = currentChannel?.contentType == ContentType.LIVE
 
     val activeRecording = remember(recordings, activeUrl) {

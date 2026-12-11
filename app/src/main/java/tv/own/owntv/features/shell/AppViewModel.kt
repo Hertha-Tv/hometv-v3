@@ -953,7 +953,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
                 val profileNames = profiles.associate { it.id to it.name }
 
                 val root = JSONObject()
-                root.put("app", "German4K")
+                root.put("app", "HomeTV")
                 root.put("version", 1)
                 root.put("exportedAt", System.currentTimeMillis())
 
@@ -1143,7 +1143,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     fun checkForUpdates(silent: Boolean = false) {
         viewModelScope.launch {
             _isCheckingUpdate.value = true
-            if (!silent) _updateStatusMessage.value = "Suche nach German4K-Updates…"
+            if (!silent) _updateStatusMessage.value = "Suche nach HomeTV-Updates…"
             val current = prefs.settingsFlow.first()
             updateManager.checkForUpdate(current.githubUpdateRepo, current.customManifestUrl)
                 .onSuccess { info ->
@@ -1151,7 +1151,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
                     _updateStatusMessage.value = if (info.isUpdateAvailable) {
                         "Neue Version ${info.versionName} verfügbar!"
                     } else {
-                        "German4K ${tv.own.owntv.BuildConfig.VERSION_NAME} ist aktuell."
+                        "HomeTV ${tv.own.owntv.BuildConfig.VERSION_NAME} ist aktuell."
                     }
                 }
                 .onFailure { err ->
@@ -1190,7 +1190,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun requestUpdateInstallation(ready: UpdateDownloadState.ReadyToInstall) {
         if (!updateManager.canRequestPackageInstalls()) {
-            _bannerMessage.value = "Bitte German4K einmalig die Installation unbekannter Apps erlauben."
+            _bannerMessage.value = "Bitte HomeTV einmalig die Installation unbekannter Apps erlauben."
             updateManager.openInstallPermissionSettings()
             return
         }

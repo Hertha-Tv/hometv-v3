@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "German4KUltra"
+rootProject.name = "HomeTVv3"
 
 include(":app")

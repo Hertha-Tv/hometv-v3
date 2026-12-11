@@ -72,7 +72,7 @@ fun MpvPlayerScreen(
         if (ch != null && ch.contentType != ContentType.LIVE) OfflineFiles.find(context, ch.id)?.absolutePath else null
     }
     val url = offlinePath ?: channel?.streamUrl ?: directUrl
-    val title = channel?.name ?: directTitle.ifBlank { "German4K Player (MPV)" }
+    val title = channel?.name ?: directTitle.ifBlank { "HomeTV Player (MPV)" }
     val isLive = channel?.contentType == ContentType.LIVE
 
     var loaded by remember(url) { mutableStateOf(false) }

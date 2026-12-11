@@ -1,6 +1,6 @@
-# German4K Ultra
+# HomeTV v3
 
-Komplett neu aufgebaute TV-App für Android TV / Fire TV – als eigenständiges Projekt nach der Architektur der Referenz-App (German4K Ultra), mit Fokus auf **schnelle Ladezeiten auf normalen Fire-TV-Sticks**.
+Komplett neu aufgebaute TV-App für Android TV / Fire TV – als eigenständiges Projekt nach der Architektur der Vorlage (German4K-Ultra-APK), mit Fokus auf **schnelle Ladezeiten auf normalen Fire-TV-Sticks**.
 
 ## Architektur
 

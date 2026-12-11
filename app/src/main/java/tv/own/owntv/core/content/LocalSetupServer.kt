@@ -100,11 +100,11 @@ class LocalSetupServer(
 
     private fun formHtml(): String = """
         <!doctype html>
-        <html><head><meta charset="utf-8"><title>German4K Einrichtung</title>
+        <html><head><meta charset="utf-8"><title>HomeTV Einrichtung</title>
         <style>body{font-family:sans-serif;background:#07050E;color:#fff;padding:24px;max-width:480px;margin:auto}
         label{display:block;margin-top:14px}input,select{width:100%;padding:10px;margin-top:4px;border-radius:8px;border:1px solid #22314F;background:#101A2E;color:#fff;box-sizing:border-box}
         button{margin-top:20px;padding:12px 20px;border-radius:8px;border:0;background:#2F7CFF;color:#fff;font-size:16px;width:100%}</style></head>
-        <body><h1>German4K Einrichtung</h1>
+        <body><h1>HomeTV Einrichtung</h1>
         <p>Diese Seite ist nur in deinem lokalen Netzwerk erreichbar. Nach dem Absenden startet der Import auf dem Fernseher.</p>
         <form method="post" action="/setup">
         <label>Anbietername<input name="name" required value="Mein IPTV"></label>
@@ -119,7 +119,7 @@ class LocalSetupServer(
     """.trimIndent()
 
     private fun successHtml(): String = """
-        <!doctype html><html><head><meta charset="utf-8"><title>German4K</title>
+        <!doctype html><html><head><meta charset="utf-8"><title>HomeTV</title>
         <style>body{font-family:sans-serif;background:#07050E;color:#fff;padding:24px;text-align:center}</style></head>
         <body><h1>Fertig!</h1><p>Der Import läuft jetzt auf dem Fernseher. Dieses Fenster kannst du schließen.</p></body></html>
     """.trimIndent()

@@ -235,7 +235,7 @@ fun HomeScreen(
                         )
                         Column {
                             Text(
-                                text = "German4K",
+                                text = "HomeTV",
                                 style = MaterialTheme.typography.headlineMedium,
                                 color = OwnWhite
                             )
